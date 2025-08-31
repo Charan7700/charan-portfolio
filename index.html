@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banavaram Charan - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            overflow-x: hidden;
+            position: relative;
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(29, 37, 49, 0.5) 1px, transparent 1px);
+            background-size: 20px 20px;
+            opacity: 0.1;
+            z-index: -1;
+        }
+        .container {
+            max-width: 1280px;
+            margin: auto;
+            padding: 2rem;
+        }
+        .bg-gradient-blue {
+            background-image: linear-gradient(to right, #0077b6, #00b4d8);
+        }
+        .card {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+            border: 1px solid #4a90e2; /* A subtle glow effect */
+        }
+        .scroll-animation {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .scroll-animation.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .link-hover:hover {
+            color: #58a6ff;
+            transform: scale(1.05);
+            transition: transform 0.3s ease-in-out;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #00c6ff, #0072ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn {
+            background: linear-gradient(to right, #4a00e0, #8e2de2);
+            color: #ffffff;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header Section -->
+    <header class="bg-gray-800 bg-opacity-50 backdrop-blur-sm sticky top-0 z-50 py-4 shadow-lg">
+        <div class="container flex justify-between items-center">
+            <h1 class="text-3xl font-bold gradient-text">Banavaram Charan</h1>
+            <nav class="hidden md:flex space-x-6 text-lg">
+                <a href="#about" class="link-hover">About</a>
+                <a href="#education" class="link-hover">Education</a>
+                <a href="#projects" class="link-hover">Projects</a>
+                <a href="#skills" class="link-hover">Skills</a>
+                <a href="#certifications" class="link-hover">Certifications</a>
+                <a href="#extracurriculars" class="link-hover">Activities</a>
+                <a href="#contact" class="link-hover">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <!-- Hero Section -->
+        <section id="about" class="scroll-animation py-20 text-center">
+            <div class="flex flex-col items-center">
+                <div class="w-40 h-40 rounded-full bg-gray-700 mb-6 border-4 border-blue-400 overflow-hidden">
+                    <img src="http://googleusercontent.com/file_content/1" alt="Banavaram Charan" class="w-full h-full object-cover">
+                </div>
+                <h2 class="text-5xl font-extrabold mb-4">Hi, I'm <span class="gradient-text">Charan</span></h2>
+                <p class="text-xl md:text-2xl max-w-3xl leading-relaxed">
+                    A results-oriented Computer Science & Engineering student with expertise in Cloud Computing (AWS & Azure), Full-Stack Development, and Cybersecurity.
+                </p>
+                <div class="mt-8 space-x-4">
+                    <a href="https://www.linkedin.com/in/banavaram-charan-733ab4222/" target="_blank" class="btn">Connect on LinkedIn</a>
+                    <a href="BANAVARAM CHARAN.pdf" download="Banavaram_Charan_Resume.pdf" class="btn">Download Resume</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="py-16">
+            <h3 class="text-4xl font-bold mb-8 text-center scroll-animation">Education</h3>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card scroll-animation">
+                    <h4 class="text-2xl font-semibold mb-2">Christ (Deemed to be University), Bangalore</h4>
+                    <p class="text-sm text-gray-400 mb-2">BTech, Computer Science & Engineering | 2021-2025</p>
+                    <p class="text-sm text-gray-400">CGPA: 8.23</p>
+                </div>
+                <div class="card scroll-animation">
+                    <h4 class="text-2xl font-semibold mb-2">Sri Chaitanya Jr College, Vijayawada</h4>
+                    <p class="text-sm text-gray-400 mb-2">2019-2021</p>
+                    <p class="text-sm text-gray-400">CGPA: 8.2</p>
+                </div>
+                <div class="card scroll-animation">
+                    <h4 class="text-2xl font-semibold mb-2">Sri Swamy Vivekananda EM High School, Sri Kalahastri</h4>
+                    <p class="text-sm text-gray-400 mb-2">2015-2019</p>
+                    <p class="text-sm text-gray-400">GPA: 9.3</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-16">
+            <h3 class="text-4xl font-bold mb-8 text-center scroll-animation">My Projects</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="card scroll-animation">
+                    <h4 class="text-2xl font-semibold mb-2">Service-Learning Project</h4>
+                    <p class="text-sm text-gray-400 mb-4">Android Studio, Java/Kotlin, SQLite, XML, Firebase</p>
+                    <p>Engineered an offline Android application for Krishna Chaitanya Residential Special School to manage student details and case studies. This ensured usability in low-connectivity areas.</p>
+                </div>
+
+                <div class="card scroll-animation">
+                    <h4 class="text-2xl font-semibold mb-2">Cloud-Based Internet Transportation System</h4>
+                    <p class="text-sm text-gray-400 mb-4">Artificial Intelligence, Cloud (AWS/Azure), Blockchain, TLS Encryption, Python</p>
+                    <p>Developed a secure data transfer system for autonomous vehicles using advanced cybersecurity techniques, integrating AI and cloud computing for enhanced efficiency and security.</p>
+                </div>
+
+                <div class="card scroll-animation">
+                    <h4 class="text-2xl font-semibold mb-2">Online Fashion Store</h4>
+                    <p class="text-sm text-gray-400 mb-4">HTML, CSS, JavaScript, React/Angular, Node.js, MySQL/MongoDB</p>
+                    <p>Planned and built a comprehensive online fashion store with a user-friendly interface. Applied secure payment gateways and product inventory management, deploying the website with SSL encryption.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-16">
+            <h3 class="text-4xl font-bold mb-8 text-center scroll-animation">My Skills</h3>
+            <div class="card p-8">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-2 text-blue-400">Languages</h4>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li>C, Python, SQL, Java, HTML, CSS</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold mb-2 text-blue-400">Cloud & IoT</h4>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li>AWS, Raspberry Pi, Sensors, Azure</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold mb-2 text-blue-400">Developer Tools</h4>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li>VS Code, Figma, Arduino IDE, Power BI, Tableau, DBMS, Linux</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold mb-2 text-blue-400">Relevant Coursework</h4>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li>Data Structures and Algorithms</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold mb-2 text-blue-400">Soft Skills</h4>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li>Time Management, Teamwork, Communication, Problem Solving</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="py-16">
+            <h3 class="text-4xl font-bold mb-8 text-center scroll-animation">Certifications & Workshops</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card scroll-animation">
+                    <h4 class="text-2xl font-semibold mb-2">CCNA Networking & PCAP Programming Essentials in Python</h4>
+                    <p class="text-sm text-gray-400">By Cisco</p>
+                </div>
+                <div class="card scroll-animation">
+                    <h4 class="text-2xl font-semibold mb-2">C Programming</h4>
+                    <p class="text-sm text-gray-400">By Young Minds</p>
+                </div>
+                <div class="card scroll-animation">
+                    <h4 class="text-2xl font-semibold mb-2">Advantech PaaS level 1, 2, 3</h4>
+                </div>
+                <div class="card scroll-animation">
+                    <h4 class="text-2xl font-semibold mb-2">Problem Solving Through Programming in C</h4>
+                    <p class="text-sm text-gray-400">By NPTEL</p>
+                </div>
+                <div class="card scroll-animation">
+                    <h4 class="text-2xl font-semibold mb-2">ServiceNow CAD, CSA</h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extracurriculars Section -->
+        <section id="extracurriculars" class="py-16">
+            <h3 class="text-4xl font-bold mb-8 text-center scroll-animation">Extracurricular Activities</h3>
+            <div class="card p-8 scroll-animation">
+                <ul class="list-disc list-inside space-y-2 text-lg">
+                    <li>**NCC (National Cadet Corps) Air Wing (2022-2025):** Active cadet with experience in parades, camps, and activities.</li>
+                    <li>**Community Service:** Actively involved in NGO volunteering and blood donation camps.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 text-center">
+            <h3 class="text-4xl font-bold mb-6 scroll-animation">Get In Touch</h3>
+            <div class="card max-w-2xl mx-auto scroll-animation">
+                <p class="text-lg mb-4">I'm always open to new opportunities and collaborations. Feel free to reach out!</p>
+                <div class="space-y-4">
+                    <a href="mailto:banavaramcharan@gmail.com" class="block w-full btn">
+                        banavaramcharan@gmail.com
+                    </a>
+                    <a href="tel:+918985897700" class="block w-full btn">
+                        +91 8985897700
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="text-center py-6 text-gray-400">
+        <p>&copy; 2024 Banavaram Charan. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Intersection Observer for scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.scroll-animation').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
